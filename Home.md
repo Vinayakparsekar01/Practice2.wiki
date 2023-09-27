@@ -4,5 +4,3 @@ A home food outlet prepares soft drinks and stores them in plastic bottles. Beca
 |Sl.No|Questions|Answer|	Objective/Function/Constraint|
 |------|-----|------|-------|
 |1.|Should the machine be automatic or manual?|The Machine should be semiautomatic|Objective|
-|2.|Machine should be fixed or portable? |The Machine should be portable| Objective|
-| 3.|What should be the maximum weight of Machine?| Less than 2kgs	| Constraint|
