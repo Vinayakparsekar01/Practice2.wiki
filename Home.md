@@ -30,6 +30,18 @@ A home food outlet prepares soft drinks and stores them in plastic bottles. Beca
 ### 1.1 Problem definition version 
 Design a semi-automatic bottle capping machine, which is able to do accurate and hygienic capping process,it should be portable and user-friendly
 ## 1.4 Identify constraints
+Step 1: Prepare a list of design constraints
+|Sl.No|Constraints|
+|-----|------|
+|01| Machine should be less weighted.|
+|02| Dimensions 5 cubic ft|
+|03| Machine should fix at least two caps per minute.|
+|04| One litre bisleri bottle should be capped.|
+|05| Machine should cap one bottle at a time.|
+|06 | The machine should work for 3 HRS continuously.
+|07 |Machine should be durable for 8 to 10 uses.|
+|08| It must be made up of non-toxic material.|
+|09 | Cost of the machine should be within Rs-4000|
 
 
 
