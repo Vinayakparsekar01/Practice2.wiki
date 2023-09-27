@@ -12,6 +12,7 @@ A home food outlet prepares soft drinks and stores them in plastic bottles. Beca
 |7. | Should the machine be user friendly? | Yes | Objective|
 |8. | What other features are expected? | It should have a indicator to signal process completion,It must be clean and hygienic,Should sense the bottle | Function|
 |9. | How much machine can cost? | Try to make it within Rs 4000 | Constraint|
+## 1.2 Basic Survey and requirements
 
 
 
