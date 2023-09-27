@@ -8,4 +8,4 @@ A home food outlet prepares soft drinks and stores them in plastic bottles. Beca
 
 |2.|Machine should be fixed or portable? |The Machine should be portable| Objective|
 
-|3.|What should be the maximum weight of Machine?|Less than 2kgs	|Constraint|
+| 3.|What should be the maximum weight of Machine?| Less than 2kgs	| Constraint|
