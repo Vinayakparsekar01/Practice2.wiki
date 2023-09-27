@@ -43,8 +43,11 @@ Step 1: Prepare a list of design constraints
 |08| It must be made up of non-toxic material.|
 |09 | Cost of the machine should be within Rs-4000|
 
-### 1.2 Problem definition version  :-
+###  Problem definition version 1.2  :-
 Design a semi-automatic bottle capping machine, which is able to do accurate and hygienic capping process, it should be portable and user friendly.Machine must not exceed the volume of 5 cubic feets , should be able to cap atleast two bottles (each 1 litre) per minute, budget to build should not exceed Rs. 4000andit should work for 3 hours continuously
+
+## 1.5 Establish Functions
+Step 1: Prepare a list of design functions
 
 
 
