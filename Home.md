@@ -49,6 +49,7 @@ Design a semi-automatic bottle capping machine, which is able to do accurate and
 ## 1.5 Establish Functions
 Step 1: Prepare a list of design functions
 |Sl.No|	Functions|
+|-------|-----|
 |01|Cap the Bottle.|
 |02|Capping is done clean and tightly to ensure safety.|
 |03|indicate that process has been completed to the user|
