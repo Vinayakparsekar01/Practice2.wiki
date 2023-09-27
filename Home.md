@@ -7,8 +7,6 @@ A home food outlet prepares soft drinks and stores them in plastic bottles. Beca
 |2.|Machine should be fixed or portable?|The Machine should be portable|Objective|
 |3. | What should be the maximum weight of Machine? | Less than 2kgs | Constraint|
 |4.| What should be the Size of Machine? | Dimensions : 1.5 ft X 1.5 ft X 1.5 ft | Constraint|
-
-
 |5. | How many caps should be fixed per minute? | At least two caps per minute | Constraint|
 
 
