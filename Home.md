@@ -28,7 +28,7 @@ A home food outlet prepares soft drinks and stores them in plastic bottles. Beca
 |03|Machine should be hygienic.|
 |04|Machine should be User-friendly|
 ### 1.1 Problem definition version 
-
+Design a semi-automatic bottle capping machine, which is able to do accurate and hygienic capping process,it should be portable and user-friendly
 
 
 
