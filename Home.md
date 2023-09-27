@@ -23,6 +23,10 @@ A home food outlet prepares soft drinks and stores them in plastic bottles. Beca
 ## 1.3 Identifying Client's Objectives
 |Sl.No|Objectives| 
 |-------|-------|
+|01|Machine should be Semi-automatic.|
+|02|Machine should be portable.|
+|03|Machine should be hygienic.|
+|04|Machine should be User-friendly|
 
 
 
