@@ -20,6 +20,7 @@ A home food outlet prepares soft drinks and stores them in plastic bottles. Beca
 |3. | Cost | Machine should be built with minimum budget|
 |4. | No of bottle to be capped | The machine should cap two bottles per minute|
 |5. | Materials to be used | Materials used to build, must be non toxic and light weight|
+## 1.3 Identifying Client's Objectives
 
 
 
