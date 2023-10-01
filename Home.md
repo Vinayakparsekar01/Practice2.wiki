@@ -61,7 +61,7 @@ Step 1: Prepare a list of design functions
 Design a semi-automatic bottle capping machine, which is able to do accurate and hygienic capping process, it should be portable and user-friendly. Machine must not exceed the volume of 5 cubic feet, should be able to cap at least two bottles (each 1 litre) per minute, budget to build should not exceed Rs. 4000 and it should work for 3 hours continuously. Machine should indicate the user after capping process is completed and should not do capping in case if bottle is empty/partially filled.(Detect the level of liquid in the bottle)
 
 
-
+# 2.1 Establishing Functions
 
 
 
