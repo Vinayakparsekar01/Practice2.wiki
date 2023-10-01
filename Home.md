@@ -78,23 +78,32 @@ Design a semi-automatic bottle capping machine, which is able to do accurate and
 |12 |Release the bottle|
 |13 |Indicate process completion|
 
-
-
+# 2.2 Function tree
 ![22-35-04-ft](https://github.com/Vinayakparsekar01/Practice2/assets/146053831/8a2c088c-e138-4760-83aa-1e07db7fb32e)
 
+# 2.3 Functional Clustering 
 ![22-35-09-ftc](https://github.com/Vinayakparsekar01/Practice2/assets/146053831/b791d315-61c3-440e-b04b-778673bae51b)
 
-
+# 2.4 Sub System Identified
+   1.Bottle Handing Unit 
+   2.Cap Handling Unit
+   3.Interface Unit 
+   4.Casing
+# 2.5 Establishing means- 
+  Morphological Chart 
 ![22-35-13-mchart](https://github.com/Vinayakparsekar01/Practice2/assets/146053831/8769529b-adc1-49d7-8091-392176b7a518)
 
+# 2.6 Concept Generation 
+## 2.6.1 Concept 1
 ![22-35-22-c1](https://github.com/Vinayakparsekar01/Practice2/assets/146053831/39af9610-e93b-4166-95d4-f78bbaf24a07)
 
-
+## 2.6.2 Concept 2
 ![22-35-26-c2](https://github.com/Vinayakparsekar01/Practice2/assets/146053831/4d9f7655-ed34-497f-b268-fb92357e183e)
 
+## 2.6.3 Concept 3
 ![23-08-29-c3](https://github.com/Vinayakparsekar01/Practice2/assets/146053831/b99ffaa5-4ded-4561-a799-ba2f023e2097)
 
-
+## 2.6.4 concept 4
 ![22-35-33-c9](https://github.com/Vinayakparsekar01/Practice2/assets/146053831/cc79ecf0-ae49-4341-a502-1af0a7e49ce6)
 
 
