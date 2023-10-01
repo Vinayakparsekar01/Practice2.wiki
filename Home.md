@@ -87,4 +87,11 @@ Design a semi-automatic bottle capping machine, which is able to do accurate and
 
 ![22-35-13-mchart](https://github.com/Vinayakparsekar01/Practice2/assets/146053831/8769529b-adc1-49d7-8091-392176b7a518)
 
+![22-35-22-c1](https://github.com/Vinayakparsekar01/Practice2/assets/146053831/39af9610-e93b-4166-95d4-f78bbaf24a07)
 
+
+![22-35-26-c2](https://github.com/Vinayakparsekar01/Practice2/assets/146053831/4d9f7655-ed34-497f-b268-fb92357e183e)
+
+![22-35-33-c9](https://github.com/Vinayakparsekar01/Practice2/assets/146053831/cc79ecf0-ae49-4341-a502-1af0a7e49ce6)
+
+![22-35-04-ft](https://github.com/Vinayakparsekar01/Practice2/assets/146053831/b3da9b4c-475f-4250-9d25-770cc7da8faa)
