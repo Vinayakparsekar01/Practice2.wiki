@@ -80,5 +80,6 @@ Design a semi-automatic bottle capping machine, which is able to do accurate and
 
 
 
+|![22-35-04-ft](https://github.com/Vinayakparsekar01/Practice2/assets/146053831/8a2c088c-e138-4760-83aa-1e07db7fb32e)|
 
 
